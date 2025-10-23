@@ -1,0 +1,14 @@
+# myenv1/
+# __pycache__/
+# secrets/
+# .env
+
+# secrets
+secrets/
+secrets/serviceAccountKey.json
+
+
+# secrets
+secrets/
+secrets/serviceAccountKey.json
+
